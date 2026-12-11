@@ -1,2 +1,2 @@
 # HOW-THE-FUCK-DO-Y
-DUDE I DONT KNOW HOW TO CODE.
+would have a ivy themed page here. uhhm. i dont know how to code and it's not helped by my dyscalculia UMM. sendhelp
